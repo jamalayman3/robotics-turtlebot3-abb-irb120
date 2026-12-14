@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<sdf version="1.6"><model name="walkway"><static>true</static><link name="link">
+
+<visual name="vis"><pose>0 0 0.001 0 0 0</pose><geometry><box><size>18.0 1.0 0.002</size></box></geometry>
+<material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Yellow</name></script></material></visual>
+</link></model></sdf>

@@ -1,0 +1,59 @@
+2026-10-25 12:43  Phase 0: workspace setup
+2026-10-25 12:45  Store m-explore-ros2 as regular files
+2026-10-25 13:57  Phase 1: factory world
+2026-10-25 14:42  Phase 2: bounded exploration patch for explore_lite
+2026-10-25 15:17  Phase 2: scan filler + frontier point targeting for explore_lite
+2026-10-25 15:29  Phase 2: explore respawn + monitor-driven return home
+2026-10-25 16:07  Phase 2: tune SLAM Toolbox against false loop closures
+2026-10-25 16:46  Phase 2: rack back panels, extra columns, SLAM Toolbox rotation limit
+2026-10-25 16:52  Phase 2: Cartographer filled scan, per-SLAM frame offsets, map saver fix
+2026-10-25 16:56  Phase 2: trinary map for explore_lite (Cartographer support)
+2026-10-25 16:59  Phase 2: per-SLAM exploration free threshold
+2026-10-25 19:45  Phase 2: coverage-route mapping (replaces explore_lite)
+2026-10-25 19:47  Fix coverage_mapper attribute name
+2026-10-25 19:51  Phase 2: rolling global costmap for coverage mapping
+2026-10-25 20:49  Phase 2: odometry-based SLAM Toolbox config
+2026-10-25 21:05  Phase 2: odometry-based map saved as navigation map
+2026-10-25 21:10  Phase 2: final 26-waypoint route, headless option, batch script
+2026-10-26 10:50  Phase 2: overhead camera, path logging, automatic report figures
+2026-10-26 11:13  Phase 2: capture node in coverage launch, waypoint 8 clearance
+2026-10-26 15:29  Phase 2 complete: final map and batch results
+2026-10-26 15:31  Phase 3: map scoring against ground truth
+2026-10-26 15:37  Phase 3: use saved state poses for ground truth
+2026-10-26 15:43  Phase 4a: navigation map with yard, keepout/speed zones, Nav2 + AMCL launch
+2026-10-26 16:02  Phase 4a: aisle-friendly inflation and progress checker
+2026-10-26 16:07  Remove robot and camera saved inside factory.world
+2026-10-26 16:15  Phase 4b: mission runner, mission launch, mission figures
+2026-10-26 16:28  Phase 4b: longer step timeout, drop-off clearance, capture delay, figure layout
+2026-10-26 17:36  Phase 4 complete: missions verified; capture handshake and recovery logging
+2026-10-26 17:43  Phase 5a: LiDAR detector and detection evaluation
+2026-10-26 17:59  Phase 5a: detector v2 (adaptive segmentation, free-end rack test, scan-time TF, unmapped status)
+2026-10-26 18:10  Phase 5a: detector v3 (closed-end structure rule, AMCL-aware map tolerance, NEW needs >=3 points)
+2026-10-26 18:44  Phase 5b: LiDAR rack aligner and align step in missions
+2026-10-26 18:45  Fix align parameter type
+2026-10-26 19:14  Phase 6: shelf boxes, pick and place in missions
+2026-10-26 19:35  Phase 6: aligner side legs, mission-only boxes, lighter camera, no shadows
+2026-10-26 20:00  Phase 6: persistent factory services, full shelf inventory, back-to-back missions
+2026-10-26 21:15  Phase 7a: multi-pick orders with Nav2-cost route optimisation, batch carrying
+2026-10-26 21:32  Phase 7a: multi-pick mission figures
+2026-10-26 21:35  Phase 7a complete: grouped step labels in mission figure
+2026-10-26 21:52  Phase 9: PyQt5 control panel; mission status, cancel and auto-exit
+2026-10-26 22:10  Phase 9: GUI v2 - continue after E-stop, return to start, start anywhere, wrapped results
+2026-10-26 22:35  GUI: unbuffered mission logs, graceful force-stop, results folder fallback
+2026-10-26 22:58  GUI: always-available E-stop (cancels all Nav2 goals), speed presets, step label
+2026-10-26 23:06  GUI: E-stop timer bound to its own mission; mission: pick errors only for reached steps
+2026-10-26 23:06  GUI: START with no selection continues an E-stopped mission
+2026-10-26 23:20  Phase 9/10: GUI v3 - obstacle placement, live detections, obstacle logging
+2026-10-26 23:27  Nav2: 0.22 m planning radius in global costmap so narrow gaps are avoided
+2026-10-26 23:35  AMCL: lower odometry noise, more beams (prevents rack-row aliasing jumps)
+2026-10-26 23:48  Clear global costmap per leg; GUI clears costmaps; planning radius 0.30
+2026-10-27 00:17  One-command start: factory_demo.launch.py + start_factory.sh (alias factory)
+2026-10-27 09:25  Phase 7b: custom factory behaviour tree + BT switch script
+2026-10-27 09:25  Record active behaviour tree in mission summary and GUI results
+2026-10-27 09:26  Phase 7b: custom factory behaviour tree + BT switch script
+2026-10-27 09:27  Restore set_bt.py after accidental paste
+2026-10-27 09:46  Pass-through waypoints reached on position only (no end-of-leg turning)
+2026-10-27 09:49  Progress check 0.2 m / 15 s for both BTs (slow zones no longer count as stuck)
+2026-10-27 10:16  Custom BT replans at 1 Hz (no turn flipping); failed steps mark mission incomplete
+2026-10-27 10:40  Robustness evaluation script (detection latency, clearance, BT comparison)
+2026-10-27 19:42  Final state for report and demo

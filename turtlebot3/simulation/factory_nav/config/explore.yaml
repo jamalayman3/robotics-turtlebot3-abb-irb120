@@ -1,0 +1,19 @@
+explore_node:
+  ros__parameters:
+    robot_base_frame: base_link
+    return_to_init: false
+    costmap_topic: map_explore
+    costmap_updates_topic: map_explore_updates
+    visualize: true
+    planner_frequency: 0.15
+    progress_timeout: 30.0
+    potential_scale: 3.0
+    orientation_scale: 0.0
+    gain_scale: 1.0
+    transform_tolerance: 0.3
+    min_frontier_size: 1.0
+    bounds_enabled: true
+    bounds_min_x: -11.8
+    bounds_max_x: 11.8
+    bounds_min_y: -7.8
+    bounds_max_y: 7.8

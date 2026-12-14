@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="factory_rack">
+    <static>true</static>
+    <link name="rack">
+      <collision name="leg_1_col"><pose>0.975 0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry></collision>
+      <visual name="leg_1"><pose>0.975 0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+
+      <collision name="leg_2_col"><pose>-0.975 0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry></collision>
+      <visual name="leg_2"><pose>-0.975 0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+
+      <collision name="leg_3_col"><pose>0.975 -0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry></collision>
+      <visual name="leg_3"><pose>0.975 -0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+
+      <collision name="leg_4_col"><pose>-0.975 -0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry></collision>
+      <visual name="leg_4"><pose>-0.975 -0.275 0.9 0 0 0</pose><geometry><box><size>0.05 0.05 1.8</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+
+      <collision name="shelf_1_col"><pose>0 0 0.3 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry></collision>
+      <visual name="shelf_1"><pose>0 0 0.3 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Orange</name></script></material></visual>
+
+      <collision name="shelf_2_col"><pose>0 0 0.8 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry></collision>
+      <visual name="shelf_2"><pose>0 0 0.8 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Orange</name></script></material></visual>
+
+      <collision name="shelf_3_col"><pose>0 0 1.3 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry></collision>
+      <visual name="shelf_3"><pose>0 0 1.3 0 0 0</pose><geometry><box><size>2.0 0.6 0.03</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Orange</name></script></material></visual>
+      <collision name="back_panel_col"><pose>0 0.29 0.9 0 0 0</pose><geometry><box><size>2.0 0.02 1.8</size></box></geometry></collision>
+      <visual name="back_panel"><pose>0 0.29 0.9 0 0 0</pose><geometry><box><size>2.0 0.02 1.8</size></box></geometry>
+        <material><script><uri>file://media/materials/scripts/gazebo.material</uri><name>Gazebo/Grey</name></script></material></visual>
+    </link>
+  </model>
+</sdf>

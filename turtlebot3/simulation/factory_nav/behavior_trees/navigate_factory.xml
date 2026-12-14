@@ -1,0 +1,38 @@
+<!--
+  Factory navigation behaviour tree (custom).
+  vs. Nav2 default: recoveries back off and replan instead of spinning
+  (spins spread AMCL in the identical rack rows); the global costmap is only cleared when no path
+  can be found at all, so known obstacles are not forgotten during recovery.
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="8" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="1.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-NoPath" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearEntireCostmap name="ClearLocalCostmap-Context" service_name="local_costmap/clear_entirely_local_costmap"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="FactoryRecoveries">
+          <Sequence name="BackOffShort">
+            <BackUp backup_dist="0.30" backup_speed="0.08"/>
+            <ClearEntireCostmap name="ClearLocalCostmap-Short" service_name="local_costmap/clear_entirely_local_costmap"/>
+          </Sequence>
+          <Wait wait_duration="3"/>
+          <Sequence name="BackOffLong">
+            <BackUp backup_dist="0.50" backup_speed="0.08"/>
+            <ClearEntireCostmap name="ClearLocalCostmap-Long" service_name="local_costmap/clear_entirely_local_costmap"/>
+          </Sequence>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

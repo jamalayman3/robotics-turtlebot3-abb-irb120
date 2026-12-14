@@ -1,0 +1,7 @@
+# Named points on maps/cartographer/carto_map_v4 (map frame, metres, degrees). Shown as quick-pick buttons in the GUI.
+# START is the map origin mark (robot centre ~0.03 m ahead of imu_link origin).
+- {name: START, x: 0.03, y: 0.0, yaw: 0}
+- {name: Top, x: 0.76, y: 0.54, yaw: -10}
+- {name: Right, x: 1.24, y: -0.34, yaw: -135}
+- {name: Bottom, x: 0.54, y: -0.76, yaw: 90}
+- {name: Centre, x: 0.64, y: -0.07, yaw: -90}

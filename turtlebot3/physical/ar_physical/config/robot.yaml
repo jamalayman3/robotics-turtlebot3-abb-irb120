@@ -1,0 +1,9 @@
+# Read by gui/arena_gui.py. Change ip / domain_id when you switch robots
+# (check on the robot with: printenv | grep -E 'ROS_|TURTLEBOT|LDS').
+ip: 192.168.0.114
+user: ubuntu
+domain_id: 44
+# Paths relative to ~/ar_physical
+map: maps/cartographer/carto_map_v4      # without .yaml
+nav2_params: config/nav2_params.yaml     # final DWB setup with keep-out filter
+points: config/points_v4.yaml
